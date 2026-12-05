@@ -11,7 +11,7 @@ depends=('glibc')
 makedepends=('git' 'go')
 provides=("bazelisk=$pkgver" 'bazel')
 conflicts=('bazelisk' 'bazel')
-source=("git+https://github.com/bazelbuild/bazelisk.git")
+source=("git+https://github.com/auraecosystem/bazelisk.git")
 sha256sums=('SKIP')
 
 
