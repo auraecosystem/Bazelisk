@@ -2,7 +2,7 @@ pkgbase = bazelisk-git
 	pkgdesc = A user-friendly launcher for Bazel
 	pkgver = 1.18.0.r0.g3f0897a
 	pkgrel = 1
-	url = https://github.com/bazelbuild/bazelisk
+	url = https://github.com/auraecosystem/bazelisk
 	arch = i686
 	arch = x86_64
 	license = Apache
@@ -13,7 +13,7 @@ pkgbase = bazelisk-git
 	provides = bazel
 	conflicts = bazelisk
 	conflicts = bazel
-	source = git+https://github.com/bazelbuild/bazelisk.git
+	source = git+https://github.com/auraecosystem/bazelisk.git
 	sha256sums = SKIP
 
 pkgname = bazelisk-git
